@@ -1,0 +1,7 @@
+samples = 4096; eigenvalue checks = 64
+winding of lower-left q = 0.9999999999999999
+max eigenvalue deviation from +/-2*pi = 8.882e-16
+minimum absolute eigenvalue on loop = 6.2831853071795853
+No eigenvalue reaches zero on this closed loop, so self-adjoint spectral flow = 0.
+The nonzero integer here is the winding of the chiral off-diagonal symbol,
+not spectral flow and not an eta jump. Its sign depends on orientation conventions.

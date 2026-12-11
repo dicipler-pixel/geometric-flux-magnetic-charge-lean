@@ -1,0 +1,36 @@
+FLAT-CONNECTION FAMILY: A_a = 2*pi*a*eta, d eta = 0
+All rows have F = dA_a = 0 and hence [F/(2*pi)] = 0.
+For a meridian n = Lk(mu,gamma) = +1 (fixed orientation):
+   a     Re half     Im half      Re full     Im full    advertised sign (w=0)
+ 0.00    1.000000    0.000000     1.000000    0.000000    -1
+ 0.25    0.707107    0.707107     0.000000    1.000000    -1
+ 0.50    0.000000    1.000000    -1.000000    0.000000    -1
+ 1.00   -1.000000    0.000000     1.000000   -0.000000    -1
+ 1.50   -0.000000   -1.000000    -1.000000    0.000000    -1
+ 2.00    1.000000   -0.000000     1.000000   -0.000000    -1
+
+DECISIVE COUNTEREXAMPLES (same Lk=1, same F=0, same advertised sign):
+a=0: half holonomy = 1.000000+0.000000j
+a=1: half holonomy = -1.000000+0.000000j
+a=0 refutes an obligatory -1; a=0.5 also gives a non-sign phase i.
+
+FACTORIZATION/LARGE-GAUGE CHECK:
+For n odd, A_a -> A_(a+1) leaves full holonomy fixed but negates its square root.
+PASS: a compatible spin lift/frame bit must compensate this square-root sign;
+      a fixed geometric w alone cannot make the displayed factors separately gauge invariant.
+
+PURE PARITY ARITHMETIC (conditionally on the advertised a=1 law):
+PASS: sign(w,n+2)=sign(w,n) and sign(w,-n)=sign(w,n).
+Meridian n=+1 or -1 therefore gives exactly the same sign for fixed w.
+unknot          : meridian parity 1; net sign w=0 -> -1; w=1 -> +1
+trefoil         : meridian parity 1; net sign w=0 -> -1; w=1 -> +1
+figure-eight    : meridian parity 1; net sign w=0 -> -1; w=1 -> +1
+5_2             : meridian parity 1; net sign w=0 -> -1; w=1 -> +1
+any other knot  : meridian parity 1; net sign w=0 -> -1; w=1 -> +1
+The knot labels are illustrative: this table checks parity, not knot geometry.
+
+FRAME-DATA CHECK:
+PASS: replacing w by w+1 mod 2 flips the displayed product.
+Thus w is essential data, not something supplied by Lk or by the knot.
+
+ALL ASSERTIONS PASSED

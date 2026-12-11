@@ -1,0 +1,7 @@
+'badBlock_chiral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'badBlock_not_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'badBlock_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'badBlock_has_eigenvalue_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'zero_mode_requires_integral_holonomies' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Lean accepted operator_check.lean (exit 0).

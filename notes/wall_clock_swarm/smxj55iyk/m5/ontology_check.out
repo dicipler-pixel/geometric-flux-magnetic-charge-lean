@@ -1,0 +1,48 @@
+CHECK 1: two incompatible electron/CN statements in the same source
+  line 219: For the right-handed trefoil $3_1$ (Seifert genus 1, fibered complement), a meridian $\mu$ has $\mathrm{Lk}(\mu,\gamma)=1$, so $n=1$ and
+  line 227: Across the chat this recurs as a single sentence: **the electron is the baseline $|n|=1$ persistent-memory knot.** The smallest protected asymmetry (§3.2), the minimal chiral loop (§3.6), the fermion-like class (§3.7), the trefoil sign (§4.2) — all the same object, read as the electron. **[recognition]**
+  line 244: - **The $CN=0$ problem** surfaced late: assigning crossing number $0$ to hydrogen, the electron, and the positron collapses distinctions that the rest of the framework needs. Flagged upstream, not patched over. **[open]**
+  Standard knot fact: CN(right trefoil)=3; the only CN=0 knot is the unknot.
+  No reconciliation mapping appears between these source lines.
+
+CHECK 2: exact Levine--Tristram signature is not the claimed unit Dirac n
+  Seifert matrix V=[[-1, 1], [0, -1]], det(V-t V^T)=t**2 - t + 1
+  Alexander unit-circle wall phases: theta=pi/3 and theta=5*pi/3.
+  theta= 30 deg: sigma(right)=+0, sigma(mirror)=+0
+  theta= 45 deg: sigma(right)=+0, sigma(mirror)=+0
+  theta= 60 deg: wall (singular form; no regular signature)
+  theta= 90 deg: sigma(right)=-2, sigma(mirror)=+2
+  theta=180 deg: sigma(right)=-2, sigma(mirror)=+2
+  theta=300 deg: wall (singular form; no regular signature)
+  Jump across simple wall pi/3: +0 -> -2; Delta sigma=-2.
+  Thus a factor 1/2 is already needed to compare this with |Delta n|=1.
+  Under the literal CN=0 assignment, all three knots are unknots:
+    species       H     e-     e+
+    sigma(-1)     0     0      0
+    Lk(mu,K)     +1    +1     +1   (oriented meridian, for every knot)
+  Optional NEW mirror-trefoil repair for e+, not present in the CN=0 assignment:
+    sigma(-1): H=0, e-(right trefoil)=-2, e+(left trefoil)=+2
+    This separates them only after externally assigning knot handedness.
+
+CHECK 3: supplied optical integer does not rank the periodic table
+  d= 250 nm: winding multiplicities {0: 1, 1: 40}
+  d= 500 nm: winding multiplicities {0: 1, 2: 40}
+  d=1000 nm: winding multiplicities {0: 1, 4: 40}
+  Contains H: False; electron: False; positron: False.
+  At every printed thickness 40/41 materials tie; only Se has the other value.
+  Code inputs: # Task A(ii). Thin film (air | n=1.5 film of thickness d | element), reflection r(lambda,d) on the Smith disk.
+  Fixed film choice: dd=np.arange(0,1001,5.0); nf=1.5
+
+CHECK 4: the code's 'ladder' is not an element ladder
+  roots_ladder_01.py:3: # (n-1 edge equations + meridian completeness; damped Newton from 3000 random starts, as ROOTS-DISK-02), then WITHIN each knot rank the solutions by
+  roots_ladder_01.py:4: # S = sum |G_j|^2 (distance from the vacuum on the Smith disk) and by volume V = sum D(z_j). Prediction (bowl law): V is a decreasing function of S, so the
+  roots_ladder_01.py:5: # Spearman correlation inside each knot is -1 and the geometric solution (the one snappy returns) is the argmin of S.
+  roots_ladder_01.py:6: # Why this tests it: ROOTS-DISK-02 only checked the top of the ladder (geometric = nearest vacuum). Here every rung is scored. Kill condition: any knot
+  S and V are continuous geometric scores; there is no element input or SF output.
+
+CHECK 5: chemistry claim versus its own counterexample
+  HTML line 72: Our polynomial. The knot potential read straight off a drawing gives one (decay, direction) root per geometry. On 79 of 79 hyperbolic knots, its top root is the knot’s complex volume. Its spectrum is the same from different drawings (13 of 13 knots tested). The true geometry is always the root nearest the vacuum (31 of 31). Torus knots give pure-direction roots: zero decay, a rational fraction of a turn. The knots that assemble themselves in chemistry are exactly of this kind.
+  HTML line 81: Torus knots give pure-direction roots: zero decay, a rational fraction of a turn. The knots that assemble themselves in chemistry are exactly of this kind.
+  HTML line 881: The film winding is an integer index of the substrate. It is exact to 10 − 15 10^{-15} and grows by one per 247 nm of film. It jumps across the circle | r 12 | = | r 01 | |r_{12}| = |r_{01}| ; selenium is the one element inside it. Lightness follows the bulk reflection (continuous). Chroma follows the integer order. Hue follows the leftover phase. The shape matches volume beside windings; the physics is Newton’s colour orders.
+  HTML line 901: What is not yet joined. The knot pieces fill the inside of the disk; the metals sit near the rim (Figure 1). The bowl region is barely reached by the elements. Clear materials (oxides, salts, glasses) live inside the disk and are the next colour test.
+  HTML line 994: Result. Five of the six privileged knots are torus knots: zero decay, pure direction. The exception, 4_1, has the smallest volume of any hyperbolic knot. Status: the fingerprint match is strong but not a formal identification; the law is untested beyond these six.

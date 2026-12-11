@@ -1,0 +1,17 @@
+LiteralDirac.lean:43:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LiteralDirac.lean:43:45: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+LiteralDirac.lean:48:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LiteralDirac.lean:48:44: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'lit_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'lit_hermitian_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'corr_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'corr_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'literal_zero_mode_not_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]

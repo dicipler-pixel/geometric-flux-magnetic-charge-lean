@@ -1,0 +1,141 @@
+
+==============================================================================
+A. What the supplied 'SF = 0 mechanism' script actually runs
+==============================================================================
+script: /workspace/nucleus/work/projects/p-c25b599fca144d46ba82bfb20ca31d62/repo/.scratch/att/v5/votkp_vacuum_disk_v5/scripts/salvage/sf_symmetry_01.py
+sha256: 92d3fae427c6bf1d7938e3339de28ac1c410f751e7f82b3e51284f7ae1d991b3
+AST counts: For = 0 ; While = 0 ; calls to eigvalsh = 1
+There is one static matrix D, no parameter path and no spectral-flow variable/counter.
+--- verbatim execution output ---
+{Gamma, D} anticommute, max dev : 0.00e+00
+spectrum +/- symmetric, max dev : 0.00e+00  -> SF = 0, eta is clean
+eigenvalues : [-6.0808, -4.4623, -3.3338, -2.1494, -1.8842, -0.4878, 0.4878, 1.8842, 2.1494, 3.3338, 4.4623, 6.0808]
+==== SF-SYMMETRY-01 complete ====
+
+==============================================================================
+B. Chiral symmetry: paired crossings and net spectral flow
+==============================================================================
+D(t) = [[0,t],[t,0]], Gamma = diag(1,-1)
+t=-1.00; ||{Gamma,D}||=0.0e+00; numeric eigenvalues=[-1.  1.]; analytic branches=(t,-t)=(-1.00,+1.00)
+t=-0.25; ||{Gamma,D}||=0.0e+00; numeric eigenvalues=[-0.25  0.25]; analytic branches=(t,-t)=(-0.25,+0.25)
+t=+0.00; ||{Gamma,D}||=0.0e+00; numeric eigenvalues=[0. 0.]; analytic branches=(t,-t)=(+0.00,-0.00)
+t=+0.25; ||{Gamma,D}||=0.0e+00; numeric eigenvalues=[-0.25  0.25]; analytic branches=(t,-t)=(+0.25,-0.25)
+t=+1.00; ||{Gamma,D}||=0.0e+00; numeric eigenvalues=[-1.  1.]; analytic branches=(t,-t)=(+1.00,-1.00)
+At t=0: +t crosses (-,+): SF contribution +1; -t crosses (+,-): SF contribution -1.
+Net SF = (+1) + (-1) = 0
+Continuous magnitudes +/-|t| touch zero but produce no net signed crossing.
+
+==============================================================================
+C. The stated flat-torus spectrum has no nonzero wall count
+==============================================================================
+(alpha,beta)=(0.13,-0.21); nearest (m,n,2pi*r)=(0, 0, np.float64(1.551832295664001)); zero multiplicity h=0; paired eta partial sum=0.0
+(alpha,beta)=(0.00,0.20); nearest (m,n,2pi*r)=(0, 0, np.float64(1.2566370614359172)); zero multiplicity h=0; paired eta partial sum=0.0
+(alpha,beta)=(0.00,0.00); nearest (m,n,2pi*r)=(0, 0, np.float64(0.0)); zero multiplicity h=2; paired eta partial sum=0.0
+Exact zero condition: m+alpha=n+beta=0 for some integers m,n.
+Thus the zero locus modulo Z^2 is the single point (alpha,beta)=(0,0), not a codimension-one wall.
+Near that point, with (alpha,beta)=(t*cos(theta),t*sin(theta)), the sole small analytic
+branches are +2*pi*t and -2*pi*t (after a constant spinor rotation).
+theta=0.000: small pair crossings +1, -1; net=0; all other modes have a fixed nonzero lower bound near t=0
+theta=0.731: small pair crossings +1, -1; net=0; all other modes have a fixed nonzero lower bound near t=0
+Endpoint eta values at generic holonomies are both zero under the eta convention in the source.
+Hence the source's displayed formula eta(final)-eta(initial)=2*SF gives SF=0 between generic endpoints.
+
+==============================================================================
+C2. Positive, reversal, and failed-repair controls
+==============================================================================
+N(t)=diag(t,1): at t=-1, eigenvalues=[-1.  1.]
+N(t)=diag(t,1): at t=+1, eigenvalues=[1. 1.]
+N has only +t crossing upward: SF(N)=+1. N(-t) has only -t crossing downward: SF=-1.
+No obstruction prevents the analytic reversal t -> -t.
+Gapped nonchiral replacement M(t)=t*sigma1+sigma3: t=-1, eigenvalues=[-1.41421356  1.41421356], ||{sigma3,M}||=2.0e+00
+Gapped nonchiral replacement M(t)=t*sigma1+sigma3: t=+0, eigenvalues=[-1.  1.], ||{sigma3,M}||=2.0e+00
+Gapped nonchiral replacement M(t)=t*sigma1+sigma3: t=+1, eigenvalues=[-1.41421356  1.41421356], ||{sigma3,M}||=2.0e+00
+M has no zero crossing (eigenvalues +/-sqrt(t^2+1)); merely breaking chirality does not create SF=1.
+Static-symmetry control S(t)=diag(t,1,-1): t=0.0, ||{G,S}||=0.0e+00
+Static-symmetry control S(t)=diag(t,1,-1): t=0.5, ||{G,S}||=1.0e+00
+At t=0 chirality holds, but the sole t branch crosses upward and SF=+1; chirality at one static matrix is insufficient.
+
+==============================================================================
+D. Knot signatures and Levine--Tristram jumps from explicit Seifert matrices
+==============================================================================
+
+3_1: V=[[1, 0], [-1, 1]]; V+V^T=[[2, -1], [-1, 2]]
+  det(V-tV^T) = t**2 - t + 1; eigenvalues(V+V^T) = [1. 3.]
+  signature=+2; |signature|/2=1
+
+4_1: V=[[1, 0], [-1, -1]]; V+V^T=[[2, -1], [-1, -2]]
+  det(V-tV^T) = -t**2 + 3*t - 1; eigenvalues(V+V^T) = [-2.23606798  2.23606798]
+  signature=+0; |signature|/2=0
+
+5_2: V=[[1, 0], [-1, 2]]; V+V^T=[[2, -1], [-1, 4]]
+  det(V-tV^T) = 2*t**2 - 3*t + 2; eigenvalues(V+V^T) = [1.58578644 4.41421356]
+  signature=+2; |signature|/2=1
+
+Levine--Tristram samples on the upper unit circle (omega=exp(i*theta))
+3_1: theta_root=1.047197551197; left sig=+0; at root sig=+1, nullity=1; right sig=+2; |jump|=2
+4_1 : no unit-circle Alexander roots; samples: [(0.05, 0), (1.570796, 0), (3.091593, 0)]
+5_2: theta_root=0.722734247813; left sig=+0; at root sig=+1, nullity=1; right sig=+2; |jump|=2
+
+==============================================================================
+E. Complex volumes: supplied recorded values, not recomputed
+==============================================================================
+SnapPy import available? False
+Per instructions, SnapPy was not installed. The following are the values recorded in the prompt/HTML:
+4_1: Vol=2.0298832, CS=+0.0000000; neither Vol+i*CS nor CS is an integer wall count
+5_2: Vol=2.8281221, CS=-3.0241284; neither Vol+i*CS nor CS is an integer wall count
+3_1 is a torus knot, not a hyperbolic-knot complex-volume example; no value is inferred from the two hyperbolic rows.
+
+==============================================================================
+F. Noncommutation alone does not construct an electron clock
+==============================================================================
+Rest H=m*gamma^0, m=hbar=c=1; ||[alpha^1,H]|| = 2.0
+t=0.0; <rest positive-energy state|alpha^1|state>=+0.000000000000
+t=0.1; <rest positive-energy state|alpha^1|state>=+0.000000000000
+t=0.7; <rest positive-energy state|alpha^1|state>=+0.000000000000
+t=2.0; <rest positive-energy state|alpha^1|state>=+0.000000000000
+A rest energy eigenstate has no oscillating velocity expectation despite the nonzero commutator.
+The supplied script computes no tau, no 720-degree return, and no value of 2*m*c^2/hbar.
+
+==============================================================================
+SUMMARY OF WHAT WAS AND WAS NOT VERIFIED
+==============================================================================
+Executed: original static chiral-symmetry script; explicit branches; torus zero/pair arithmetic;
+          exact Seifert determinants; numeric matrix signatures/LT jumps; rest-state Dirac evolution.
+Not recomputed: SnapPy complex volumes (SnapPy absent, as permitted by the task).
+No supplied computation defines an electron knot complement, a torus holonomy path, or a map from
+SF/linking/signature to an experimentally measurable electron observable.
+
+===============================================================================
+LEAN KERNEL/AXIOM TRANSCRIPT (lean CountMeCore.lean; exit 0)
+===============================================================================
+CountMeCore.lean:42:18: warning: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [s1, s3, Fin.sum_univ_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CountMeCore.lean:42:36: warning: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [s1, s3, Matrix.mul_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CountMeCore.lean:42:58: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+CountMeCore.lean:42:54: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CountMeCore.lean:42:58: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'phaseZ_add_two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'meridian_determinant_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'meridian_full_phase_even_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'meridian_full_phase_odd_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'reverse_meridian_determinant_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'chiral_along_whole_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'paired_crossing_net_flow' depends on axioms: [propext]
+'single_crossing_reversal' depends on axioms: [propext]

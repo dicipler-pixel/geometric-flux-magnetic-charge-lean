@@ -1,0 +1,47 @@
+1. CONSTANT FOURIER BLOCK OF THE OPERATOR AS PRINTED
+M(alpha,beta) = i*alpha*sigma1 + i*beta*sigma2 =
+⎡   0     ⅈ⋅α + β⎤
+⎢                ⎥
+⎣ⅈ⋅α - β     0   ⎦
+M^H + M = Matrix([[0, 0], [0, 0]])
+M^H = -M: True
+M^2 = Matrix([[-alpha**2 - beta**2, 0], [0, -alpha**2 - beta**2]])
+eigenvalues = [-sqrt(-alpha**2 - beta**2), sqrt(-alpha**2 - beta**2)]
+at alpha=1/10,beta=0: M = [[0, I/10], [I/10, 0]]
+numerical eigenvalues = [-0.1j, 0.1j]
+claimed real zero-mode pair = +/- pi/5 = +/- 0.628318530717959
+The adjoint discrepancy for the full operator is D^H-D = -2*i*(alpha*sigma1+beta*sigma2).
+
+2. STANDARD SELF-ADJOINT REPAIR AND ITS ZERO LOCUS
+R(x,y) = -x*sigma1-y*sigma2 =
+⎡   0      -x + ⅈ⋅y⎤
+⎢                  ⎥
+⎣-x - ⅈ⋅y     0    ⎦
+R^H-R = Matrix([[0, 0], [0, 0]])
+R^2/(x^2+y^2) = I: True
+eigenvalues = [-sqrt(x**2 + y**2), sqrt(x**2 + y**2)]
+A displayed eigenvalue is zero iff m+alpha=n+beta=0.
+For real alpha,beta this says alpha=-m and beta=-n, hence both are integers.
+Thus in H=(R/Z)^2 the zero locus is exactly {(0,0)}, not codimension-one rational walls.
+(alpha,beta)=(0,0): zero blocks=[(0, 0)], h=2, eta=0, n=(eta+h)/2=1
+(alpha,beta)=(1/4,0): zero blocks=[], h=0, eta=0, n=(eta+h)/2=0
+(alpha,beta)=(1/2,1/2): zero blocks=[], h=0, eta=0, n=(eta+h)/2=0
+
+3. TRANSVERSE PATH THROUGH THE ONLY ZERO
+P(t) = [[0, -2*pi*t], [-2*pi*t, 0]]
+analytic eigenvalues and slopes: -2*pi*t (slope -2*pi), +2*pi*t (slope +2*pi)
+sum of signed crossing slopes = 0
+t=-1/10: ordinary eigenvalues = +/-2*pi*abs(t) = +/-0.628318530717959; h=0; n=(eta+h)/2=0
+t=0: ordinary eigenvalues = +/-2*pi*abs(t) = +/-0; h=2; n=(eta+h)/2=1
+t=1/10: ordinary eigenvalues = +/-2*pi*abs(t) = +/-0.628318530717959; h=0; n=(eta+h)/2=0
+The paired analytic crossings have net spectral flow 0; n is 0 on both sides.
+
+4. POINT-FUNCTION CONSEQUENCE
+At every point the nonzero spectrum is +/- paired, hence eta=0.
+For the periodic spin structure h=0 away from (0,0) and h=2 at (0,0).
+Consequently the source's n(D)=(eta+h)/2 has range {0,1} only.
+For any two generic points, eta_final-eta_initial=0; its formula Delta eta=2*SF forces SF=0.
+Therefore this point signature cannot give three pairwise distinct values to H,e-,e+.
+Assigning a path-history SF instead is extra path data, not a function of (alpha,beta) or element data.
+Under (alpha,beta)->(-alpha,-beta), reindex (m,n)->(-m,-n): the spectrum, h, eta and n are unchanged.
+Thus modelling charge conjugation by holonomy reversal gives n(e-)=n(e+), not opposite signatures.

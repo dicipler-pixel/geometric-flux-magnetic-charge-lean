@@ -1,0 +1,25 @@
+GENERAL LITERAL FOURIER SYMBOL
+D_mn = Matrix([[0, I*alpha + beta - 2*pi*m + 2*I*pi*n], [I*alpha - beta - 2*pi*m - 2*I*pi*n, 0]])
+D_mn^2 = Matrix([[-(-I*alpha + beta + 2*pi*m + 2*I*pi*n)*(I*alpha + beta - 2*pi*m + 2*I*pi*n), 0], [0, -(-I*alpha + beta + 2*pi*m + 2*I*pi*n)*(I*alpha + beta - 2*pi*m + 2*I*pi*n)]])
+D_mn^* - D_mn = Matrix([[0, -2*I*alpha - 2*beta], [-2*I*alpha + 2*beta, 0]])
+
+MODE (0,0): HERMITICITY FAILURE AND EIGENVALUES
+D_00 = Matrix([[0, I*alpha + beta], [I*alpha - beta, 0]])
+D_00^* - D_00 = Matrix([[0, -2*I*alpha - 2*beta], [-2*I*alpha + 2*beta, 0]])
+D_00 eigenvalues = [-sqrt(-alpha**2 - beta**2), sqrt(-alpha**2 - beta**2)]
+
+NUMERIC: literal eigenvalues versus the programme's claimed real pair
+(a,b,m,n)=(0.2,0.0,0,0): eig=[-0.2*I, 0.2*I]; claimed=[1.25663706143592, -1.25663706143592]; ||D*-D||max=0.4; best_pair_error=1.27245
+(a,b,m,n)=(0.2,0.3,0,0): eig=[-1.28676715395341e-33 - 0.360555127546399*I, -1.28676715395341e-33 + 0.360555127546399*I]; claimed=[2.26543467982780, -2.26543467982780]; ||D*-D||max=0.72111; best_pair_error=2.29395
+(a,b,m,n)=(0.2,0.0,1,0): eig=[-6.28318530717959 + 0.2*I, 6.28318530717959 - 0.2*I]; claimed=[7.53982236861550, -7.53982236861550]; ||D*-D||max=0.4; best_pair_error=1.27245
+(a,b,m,n)=(0.2,0.3,-2,5): eig=[-33.8346839483034 + 0.20427274711529*I, 33.8346839483034 - 0.20427274711529*I]; claimed=[35.1690037326126, -35.1690037326126]; ||D*-D||max=0.72111; best_pair_error=1.34987
+
+CORRECTED SELF-ADJOINT OPERATOR: sigma_j*(-i*d_j + 2*pi*holonomy)
+C_mn^* - C_mn = Matrix([[0, 0], [0, 0]])
+C_mn^2 = Matrix([[4*pi**2*(alpha + m - I*(beta + n))*(alpha + m + I*(beta + n)), 0], [0, 4*pi**2*(alpha + m - I*(beta + n))*(alpha + m + I*(beta + n))]])
+(a,b,m,n)=(0.2,0.0,0,0): eig=[(-1.2566370614359175+0j), (1.2566370614359175+0j)]; claimed=[(-1.2566370614359175+0j), (1.2566370614359175+0j)]; error=0
+(a,b,m,n)=(0.2,0.3,0,0): eig=[(-2.265434679827796+7.771325104781326e-65j), (2.265434679827796+7.771325104781326e-65j)]; claimed=[(-2.265434679827796+0j), (2.265434679827796+0j)]; error=7.77e-65
+(a,b,m,n)=(0.2,0.0,1,0): eig=[(-7.5398223686155035+0j), (7.5398223686155035+0j)]; claimed=[(-7.5398223686155035+0j), (7.5398223686155035+0j)]; error=0
+(a,b,m,n)=(0.2,0.3,-2,5): eig=[(-35.169003732612595-4.09989812061444e-64j), (35.169003732612595-4.09989812061444e-64j)]; claimed=[(-35.16900373261259+0j), (35.16900373261259+0j)]; error=7.11e-15
+(a,b,m,n)=(0.7,-0.4,2,-3): eig=[(-27.279445959222443+4.26536900256021e-64j), (27.279445959222443+4.26536900256021e-64j)]; claimed=[(-27.279445959222443+0j), (27.279445959222443+0j)]; error=4.27e-64
+SUMMARY: worst corrected Hermitian residual=0; worst corrected eigenvalue error=7.11e-15

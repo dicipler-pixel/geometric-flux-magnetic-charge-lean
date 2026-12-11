@@ -1,0 +1,5 @@
+'WallClock.sfRate_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallClock.sfRate_double_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallClock.sfRate_one_eq_well' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallClock.staticRecord_independent_of_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_WALL_SECONDS=3.26

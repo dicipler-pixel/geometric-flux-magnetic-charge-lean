@@ -1,0 +1,37 @@
+1. Hurwitz-zeta check of eta(r)=1-2r, 0<r<1
+r=0.25: numerical=0.5, formula=0.5
+r=0.5: numerical=0.0, formula=0.0
+r=0.75: numerical=-0.5, formula=-0.5
+r=0.9: numerical=-0.8, formula=-0.8
+Convergence of the analytically continued value at r=1/4:
+  s=    2: 14.65544950683550424087365624
+  s=    1: nan
+  s=  0.1: 0.6180004068691823043853442404
+  s=0.001: 0.5010856489165187555744604116
+  s=    0: 0.5
+
+2. A full periodic pump contradicts eta(final)-eta(initial)=2 SF
+path: t in [-1/4, 3/4], zero crossings (j,t): [(0, 0)]
+lambda_0(initial)=-0.25, lambda_0(crossing)=0, lambda_0(final)=0.75: SF=1
+initial fractional holonomy r=3/4; final r=3/4
+The spectra at the endpoints are identical by j -> j+1.
+eta(initial)=-1/2, eta(final)=-1/2, difference=0
+But 2 SF=2; therefore the asserted identity fails. Full APS needs K=1.
+Local one-sided values at t=-+1/1000: left=-499/500, right=499/500
+Their jump is 499/250; the exact formula is 2-4*eps, tending to 2.
+
+3. Eta and reduced eta are not integer spectral-flow counts
+At r=1/4: eta=1/2, h=0, xi=(eta+h)/2=1/4; neither eta nor xi is an integer.
+
+4. Reduced eta at the flat 2-torus degeneracy counts kernel, not SF
+away: eta=0, h=0, xi=0
+wall: eta=0, h=2, xi=1
+Crossing and returning to a generic point gives xi=0 again; eta difference=0.
+The wall value xi=1 is a zero-mode correction, not evidence for |SF|=1.
+
+5. Reversal is allowed and negates spectral flow
+forward SF=1; reverse SF=-1; concatenated SF=0
+reverse endpoint eta difference=0; 2 SF(reverse)=-2
+No topological obstruction to reversal follows from APS or zero crossings.
+A positive closed holonomy loop starts and ends at the same operator C;
+the rule C1<C2 iff some path has positive SF would therefore imply C<C.

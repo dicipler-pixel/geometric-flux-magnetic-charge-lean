@@ -1,0 +1,8 @@
+Torusknot Alexander polynomials (unnormalized representative):
+  T(2,3): Delta=t**2 - t + 1; genus=1
+  T(2,5): Delta=t**4 - t**3 + t**2 - t + 1; genus=2
+  T(3,4): Delta=t**6 - t**5 + t**3 - t + 1; genus=3
+Coprime 2 <= p < q <= 100 with genus 1: [(2, 3)]
+Trefoil group abelianization check: 2*a = 6 , 3*b = 6 , central z=a^2=b^3 maps to 6
+Thus z has nonzero image in Z and is nontrivial; commutation with a,b is Lean-checked.
+PASS: exact polynomial, finite arithmetic, and abelianization checks
