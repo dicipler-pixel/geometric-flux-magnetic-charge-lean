@@ -1,0 +1,43 @@
+SYMBOLIC CN RATIOS
+k^(4/2)/k^(3/2) = sqrt(k)
+k=3 ratio = sqrt(3) = 1.732050807568877
+complete Origin chain k=3*9=27 ratio = 3*sqrt(3) = 5.196152422706632
+if f3=14.14 Hz: k=3 gives f4 = 24.491198419023924 Hz; k=27 gives f4 = 73.47359525707178 Hz
+
+STATIC OPEN OR CLOSED DC INTERFEROMETER
+open-static mean= 1.0796982036818101 max positive amplitude= 0.0
+closed-static mean= 0.6459641563088122 max positive amplitude= 0.0
+
+DRIVEN CLOSED PATH: line = |q|*v/L
+q= 1 L= 8.0: FFT 0.500000 Hz; predicted 0.500000 Hz; amplitude 0.300000000000
+q= 1 L=16.0: FFT 0.250000 Hz; predicted 0.250000 Hz; amplitude 0.300000000000
+q= 1 L=32.0: FFT 0.125000 Hz; predicted 0.125000 Hz; amplitude 0.300000000000
+q=-1 L= 8.0: FFT 0.500000 Hz; predicted 0.500000 Hz; amplitude 0.300000000000
+q=-1 L=16.0: FFT 0.250000 Hz; predicted 0.250000 Hz; amplitude 0.300000000000
+q=-1 L=32.0: FFT 0.125000 Hz; predicted 0.125000 Hz; amplitude 0.300000000000
+q= 2 L= 8.0: FFT 1.000000 Hz; predicted 1.000000 Hz; amplitude 0.300000000000
+q= 2 L=16.0: FFT 0.500000 Hz; predicted 0.500000 Hz; amplitude 0.300000000000
+q= 2 L=32.0: FFT 0.250000 Hz; predicted 0.250000 Hz; amplitude 0.300000000000
+
+SIZE TEST, SAME q AND v: doubling L halves the frequency
+q=1: 0.5/0.25 = 2.0
+q=3: 1.5/0.75 = 2.0
+
+KNOT-RATIO FORMULAS (fixed L,v)
+event-count law: f4/f3 = N4/N3, N=sum_j |Delta n_j|
+phase/SF law:    f4/f3 = |q4/q3|, q=sum_j Delta n_j
+minimal identical 1D pumps q3=q4=1: ratio = 1.0
+signed cancellation example: Delta n=(-1,+1,+1): N=3, q=1
+all-crossings-opposite example: Delta n=(-1,+1): N=2, q=0
+
+MEAN EVENT RATE IS NOT NECESSARILY A LINE FREQUENCY
+events/lap at offsets [0, 1/4] ; mean event rate = 2/T
+harmonic ell=0: T*c_ell = 2
+harmonic ell=1: T*c_ell = 1 - I
+harmonic ell=2: T*c_ell = 0
+harmonic ell=3: T*c_ell = 1 + I
+harmonic ell=4: T*c_ell = 2
+Thus mean rate 2/T coexists with zero Fourier coefficient at 2/T;
+nonzero lines occur at 1/T, 3/T, 4/T instead (within ell=1..4).
+
+ALL ASSERTIONS PASSED

@@ -1,0 +1,65 @@
+=== 1. Displayed operator, as written ===
+H(m,n) =
+⎡              0                 β + 2⋅ⅈ⋅π⋅n + ⅈ⋅(α + 2⋅ⅈ⋅π⋅m)⎤
+⎢                                                             ⎥
+⎣-β - 2⋅ⅈ⋅π⋅n + ⅈ⋅(α + 2⋅ⅈ⋅π⋅m)                0              ⎦
+H - H^dagger =
+⎡     0       2⋅ⅈ⋅α + 2⋅β⎤
+⎢                        ⎥
+⎣2⋅ⅈ⋅α - 2⋅β       0     ⎦
+expected 2*i*(alpha*s1+beta*s2) =
+⎡      0        2⋅ⅈ⋅(α - ⅈ⋅β)⎤
+⎢                            ⎥
+⎣2⋅ⅈ⋅(α + ⅈ⋅β)        0      ⎦
+H^2 + ((2*pi*i*m+alpha)^2+(2*pi*i*n+beta)^2)*Id =
+⎡0  0⎤
+⎢    ⎥
+⎣0  0⎦
+At m=n=0, alpha=1, beta=0: H =
+⎡0  ⅈ⎤
+⎢    ⎥
+⎣ⅈ  0⎦
+eigenvalues = {-I: 1, I: 1}
+claimed first eigenvalue pair would be [-2*pi, 2*pi]
+H^2 at this point = Matrix([[-1, 0], [0, -1]])
+
+=== 2. Minimal self-adjoint repair ===
+Hr - Hr^dagger = Matrix([[0, 0], [0, 0]])
+Hr^2 - 4*pi^2*((m+alpha)^2+(n+beta)^2)*Id =
+⎡0  0⎤
+⎢    ⎥
+⎣0  0⎦
+eigenvalues at m=1,n=-2,alpha=1/7,beta=-1/5 =
+⎧-2⋅√7529⋅π      2⋅√7529⋅π   ⎫
+⎨───────────: 1, ─────────: 1⎬
+⎩    35             35       ⎭
+claimed radius squared at this example = 7529/1225
+chirality {sigma3,Hr} = Matrix([[0, 0], [0, 0]])
+
+=== 3. Zero locus of the repaired spectrum ===
+A zero requires m+alpha=0 AND n+beta=0 for integers m,n.
+Hence alpha and beta must both be integers; on (R/Z)^2 this is only (0,0).
+alpha=1/2, beta=0: nearest (m,n)=(-1,0), min r^2=1/4
+alpha=1/3, beta=2/3: nearest (m,n)=(0,-1), min r^2=2/9
+alpha=0, beta=0: nearest (m,n)=(0,0), min r^2=0
+At alpha=beta=m=n=0, repaired Fourier matrix = Matrix([[0, 0], [0, 0]])
+Therefore the zero Fourier block has kernel dimension 2; every other block there is nonzero.
+
+=== 4. Eta consequence of the repaired symmetric spectrum ===
+For r != 0 the block has one eigenvalue +2*pi*r and one -2*pi*r.
+Thus each block contributes sign(lambda)*abs(lambda)^(-s) + sign(-lambda)*abs(-lambda)^(-s) = 0.
+At r=0 the two zero eigenvalues are omitted from the displayed eta sum.
+So eta(D_{alpha,beta})=0 for every holonomy under the repaired symmetric spectrum.
+Consequently the source's displayed generic-endpoint formula eta1-eta0=2*SF forces SF=0.
+
+=== 5. The alleged single paired crossing, computed exactly ===
+The zero-mode block on alpha=t,beta=0 is Hr(t) =
+⎡  0     -2⋅π⋅t⎤
+⎢              ⎥
+⎣-2⋅π⋅t    0   ⎦
+Hr(t)*[1,-1] - (2*pi*t)*[1,-1] = Matrix([[0], [0]])
+Hr(t)*[1,1] - (-2*pi*t)*[1,1] = Matrix([[0], [0]])
+Signed spectral flow = (+1 for +2*pi*t) + (-1 for -2*pi*t) = 0.
+Unsigned zero-crossing count = 2; net spectral flow = 0.
+For t != 0, the +/- pair makes eta=0; so eta(final)-eta(initial)=0, not 2.
+At t=0, h=2; away from t=0, h=0. Hence (eta+h)/2 is 1 only at the isolated singular point, 0 on both sides.

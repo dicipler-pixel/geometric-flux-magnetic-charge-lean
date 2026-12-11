@@ -1,0 +1,8 @@
+labelled arrays have shape (2, 13, 13)
+CN=3 vs CN=4, same holonomy: array_equal = True
+CN=3 vs CN=4, same holonomy: max |difference| = 0.0
+spectrum sha256 = 1eac78c3ec3944df304bdb3577bde2ac9ed1c1629e64b880387f25f8c853b90b
+1001 samples on common holonomy loop: array_equal = True
+Origin Spin^c meridian phases (3_1, 4_1) = (-1, -1)
+control, alpha shifted by 0.01: array_equal = False
+control max |difference| = 0.06276416441383503

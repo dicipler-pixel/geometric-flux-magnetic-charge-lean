@@ -1,0 +1,61 @@
+(A) The Fourier-block form of the stated massless torus operator
+D(qx,qy) = Matrix([[0, q_x - I*q_y], [q_x + I*q_y, 0]])
+eigenvalues = [-sqrt(q_x**2 + q_y**2), sqrt(q_x**2 + q_y**2)]
+{sigma_3,D} = Matrix([[0, 0], [0, 0]])
+sigma_3^2 = Matrix([[1, 0], [0, 1]])
+Chirality holds for every qx,qy, hence along every torus-holonomy path.
+This Hermitian block uses the repaired connection terms +2*pi*i*alpha/beta;
+the displayed operator with real constant terms is not itself self-adjoint.
+
+(B) A zero-locus crossing, with chirality along the whole path
+H(t) = t*sigma_1; eigenvalue branches = -t, +t
+at t<0: eigenvalues = [-1, 1]
+at t>0: eigenvalues = [-1, 1]
+signed crossing contributions = up [1] , down [-1]
+SF = sum(contributions) = 0
+eta(t<0) = #positive-#negative = 0
+eta(t>0) = #positive-#negative = 0
+eta(final)-eta(initial) = 0
+h(t=0) = dim ker H(0) = 2
+Gross number of crossing eigenvalue branches = 2; SF is their SIGNED net.
+Explicitly: on the unit alpha winding from 1/4 to 5/4 with beta=0,
+only (m,n)=(-1,0) crosses, at alpha=1; put t=2*pi*(alpha-1).
+If that unit holonomy winding is the proposed meridian implementation,
+the disk/Seifert-surface result Lk=+1 coexists with this SF=0.
+
+(C) Positive control: one nonchiral upward crossing has SF=+1
+N(t) = diag(t,1); endpoint diagonal entries: [-1, 1] to [1, 1]
+crossing contributions = [+1], so SF = 1
+eta(initial), eta(final), difference = 0 2 2
+Reversed path N(-t)=diag(-t,1) has one downward crossing: SF = -1.
+No topological obstruction prevents reversing this analytic path.
+At generic t>0, eigenvalues are distinct and positive, so no constant
+chirality can anti-commute with the whole family N(t).
+
+(D) Chirality of one static crossing matrix does NOT determine SF
+S(t) = diag(t,1,-1), G = Matrix([[1, 0, 0], [0, 0, 1], [0, 1, 0]])
+G^2-I = Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])
+{G,S(0)} = Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])
+S(0) eigenvalues = [0, 1, -1]
+The only crossing is the t branch, so SF(S) = +1.
+Anticommutation at t=0 alone is insufficient; {G,S(t)} for generic t =
+Matrix([[2*t, 0, 0], [0, 0, 0], [0, 0, 0]])
+
+(E) Merely breaking chirality is not enough to make a tick
+M(t) = t*sigma_1 + sigma_3; {sigma_3,M} = Matrix([[2, 0], [0, 2]])
+eigenvalues = [-sqrt(t**2 + 1), sqrt(t**2 + 1)]
+These branches never reach zero for real t: breaking chirality has gapped
+the crossing, so SF is still 0. A repair must exhibit a NEW nonzero crossing.
+
+(F) Linking transport retains only parity
+Lk = -3 -> (-1)^Lk = -1 ; (-1)^(Lk+2) = -1
+Lk = -2 -> (-1)^Lk =  1 ; (-1)^(Lk+2) =  1
+Lk = -1 -> (-1)^Lk = -1 ; (-1)^(Lk+2) = -1
+Lk =  0 -> (-1)^Lk =  1 ; (-1)^(Lk+2) =  1
+Lk =  1 -> (-1)^Lk = -1 ; (-1)^(Lk+2) = -1
+Lk =  2 -> (-1)^Lk =  1 ; (-1)^(Lk+2) =  1
+Lk =  3 -> (-1)^Lk = -1 ; (-1)^(Lk+2) = -1
+Lk =  4 -> (-1)^Lk =  1 ; (-1)^(Lk+2) =  1
+The sign cannot distinguish Lk=1 from Lk=3, or Lk=+1 from Lk=-1.
+
+ALL EXACT ASSERTIONS ABOVE WERE EVALUATED BY SYMPY

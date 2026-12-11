@@ -1,0 +1,21 @@
+D_t = -i d/dx + t on S^1, eigenfunctions exp(i*m*x), eigenvalues m+t.
+Every analytic eigenbranch has slope +1, so increasing t crosses one mode upward at each integer.
+Choose basepoint t0=1/2. Straight-path SF is
+N(t)= floor(t) for t not in Z: integers strictly between 1/2 and t are counted with orientation.
+t=-5/2: signed integers crossed=[-2, -1, 0], N=-3, floor(t)=-3
+t=-3/2: signed integers crossed=[-1, 0], N=-2, floor(t)=-2
+t=-1/2: signed integers crossed=[0], N=-1, floor(t)=-1
+t= 1/4: signed integers crossed=[], N=0, floor(t)=0
+t= 3/4: signed integers crossed=[], N=0, floor(t)=0
+t= 5/4: signed integers crossed=[1], N=1, floor(t)=1
+t= 9/4: signed integers crossed=[1, 2], N=2, floor(t)=2
+Peeling by one rung is decreasing t across one integer: Delta N=-1.
+But D_(t+1)=exp(-i*x) D_t exp(i*x), so the operator on holonomy space R/Z is unchanged while N(t+1)=N(t)+1.
+Therefore N lives on the universal-cover/path history, not on a point of R/Z.
+In centred coordinate u=t-1/2, N(u)=floor(u+1/2), hence N(-u)=-N(u) away from walls.
+Centred antisymmetry checked on six generic points; using it for e+/e- would require assigning opposite u values.
+
+Eta check on 0<t<1 (positive branch m>=0, negative branch m<=-1):
+eta(t)=zeta(0,t)-zeta(0,1-t)= 1 - 2*t
+This nonconstant eta contrasts with eta=0 for the symmetric T^2 spectrum.
+COST: this working example uses S^1 and a chosen basepoint/oriented lift; it does not repair the T^2 point function or provide an element-to-t map.

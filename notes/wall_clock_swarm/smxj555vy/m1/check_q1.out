@@ -1,0 +1,34 @@
+1. Literal real-alpha convention is not self-adjoint
+   Hermitian defect ||D-D^*|| = 3.97383530631844
+   literal eigenvalues = [ 0.-1.40496295j -0.+1.40496295j]
+   claimed real magnitudes = +/- 1.4049629462081454
+
+2. Exact sign symmetry of the standard repaired/stated spectrum
+   (a,b)=(0.17,-0.11): min|lambda|=1.272248058, max opposite-pair error=0
+   (a,b)=(0.00,0.00): min|lambda|=0, max opposite-pair error=0
+   origin eigenvalues nearest zero: [ 0.          0.         -6.28318531 -6.28318531 -6.28318531 -6.28318531]
+   (a,b)=(1.00,-2.00): min|lambda|=0, max opposite-pair error=0
+   (a,b)=(-0.49,0.50): min|lambda|=4.398678491, max opposite-pair error=0
+
+3. Radial labels touch; analytic labels cross in opposite directions
+       t      +2pi*t      -2pi*t       numerical sorted eigenvalues
+     -0.25    -1.570796     1.570796       [-1.57079633  1.57079633]
+     -0.10    -0.628319     0.628319       [-0.62831853  0.62831853]
+      0.00     0.000000    -0.000000       [0. 0.]
+      0.10     0.628319    -0.628319       [-0.62831853  0.62831853]
+      0.25     1.570796    -1.570796       [-1.57079633  1.57079633]
+   Analytic slopes are +2pi and -2pi: crossing contributions +1 and -1.
+   Radial programme labels are +2pi*|t| >= 0 and -2pi*|t| <= 0.
+   t=-0.25: positive eigenvalue count = 1
+   t=-0.10: positive eigenvalue count = 1
+   t= 0.10: positive eigenvalue count = 1
+   t= 0.25: positive eigenvalue count = 1
+
+4. A noncontractible-looking zero-avoiding circle has no zero encounter
+   minimum |lambda| along loop = 1.256637061435917
+   maximum opposite-pair error = 0.0
+   no zero encounter => SF = 0; all eta pairs cancel => eta = 0
+
+5. Truncated eta(s) at s=3 (pair sum, not a conditionally ordered limit)
+   (a,b)=(0.17,-0.11): truncated eta(3) = -1.0566227797229044e-16
+   (a,b)=(0.31,0.22): truncated eta(3) = 3.1983964088322381e-18

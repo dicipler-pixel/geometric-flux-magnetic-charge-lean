@@ -1,0 +1,31 @@
+CountMeCore.lean:42:18: warning: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [s1, s3, Fin.sum_univ_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CountMeCore.lean:42:36: warning: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [s1, s3, Matrix.mul_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CountMeCore.lean:42:58: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+CountMeCore.lean:42:54: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CountMeCore.lean:42:58: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'phaseZ_add_two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'meridian_determinant_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'meridian_full_phase_even_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'meridian_full_phase_odd_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'reverse_meridian_determinant_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'chiral_along_whole_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'paired_crossing_net_flow' depends on axioms: [propext]
+'single_crossing_reversal' depends on axioms: [propext]

@@ -1,0 +1,36 @@
+=== NET SPECTRAL FLOW, REVERSAL, REPARAMETRIZATION ===
+A: eigenvalues at start/end: [-1.  2.] [1. 2.]
+SF(A) = 1 ; SF(reverse A) = -1 ; SF(A then reverse A) = 0
+A with linear parametrization: upward crossings=1, endpoint SF=1
+A with cubic  parametrization: upward crossings=1, endpoint SF=1
+A with cosine parametrization: upward crossings=1, endpoint SF=1
+
+=== A SYMMETRIC SPECTRUM DOES NOT COUNT UNSIGNED CROSSINGS ===
+max |Gamma B+B Gamma| = 0.0
+max deviation from +/-|t| = 0.0
+B'(0) eigenvalues (crossing form) = [-1.  1.] ; signature = 0
+Analytic branches +t and -t cross in opposite directions: net SF(B) = 0
+Raw number of analytic branches through zero = 2; unsigned count is not |SF|.
+
+=== HOLONOMY IS PARITY MEMORY, NOT AN IRREVERSIBLE COUNTER ===
+w=0, Lk= 1: transport sign -1; after two loops +1
+w=0, Lk= 3: transport sign -1; after two loops +1
+w=0, Lk=-1: transport sign -1; after two loops +1
+Lk=1 and Lk=3 have the same transported sign; two traversals erase the sign.
+
+=== REST DIRAC OPERATOR: STATE-DEPENDENT ZITTERBEWEGUNG ===
+eigenvalues(alpha) = [-1. -1.  1.  1.]
+max |[H,alpha]-2H alpha| = 0.0 ; max |[H,alpha]| = 2.0
+max |P+ alpha P+| = 0.0 (positive-rest-sector oscillatory velocity expectation is absent)
+max |alpha(t)-[cos(2t)alpha+i sin(2t)H alpha]| = 2.2366872104152263e-16
+max |P+ alpha(t) P+| over a full cycle = 0.0
+mixed +/- state: max |<alpha(t)>-cos(2t)| = 4.440892098500626e-16
+alpha(t) period = pi in E=hbar=1 units, angular frequency 2E/hbar; existence depends on +/- overlap.
+
+=== NUMERICAL SCALE ONLY (NOT A MEASURED ELECTRON TICK) ===
+input electron mass [kg] = 9.1093837015e-31
+m c^2 [J] = 8.187105776824e-14
+2 m c^2/hbar [radian/s] = 1.552688141259e+21
+(2 m c^2/hbar)/(2 pi) [cycles/s] = 2.471179927615e+20
+2 pi/omega [s] = 4.046649897182e-21
+These constants imply only a characteristic scale. No knot-to-alpha(t) dynamics or tick observable is defined.

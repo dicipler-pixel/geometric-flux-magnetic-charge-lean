@@ -1,0 +1,5 @@
+'phase_add_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'phase_add_two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'meridian_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'parityClass_add_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'meridian_parity_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
