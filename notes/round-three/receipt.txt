@@ -1,0 +1,19 @@
+PASS unit vector
+PASS mean angular weight
+PASS angular entry
+PASS mixed entry
+PASS deficit
+PASS radial phase cost
+PASS radial entry
+PASS zero flux
+PASS equator half turn amplitude
+PASS Veronese unit
+PASS Veronese angular
+PASS Veronese radial
+PASS Veronese flux
+REJECT reverse only the last radial phase at q=1: -11*sqrt(3)/360
+REJECT omit projection in the metric at q=1: 1/12
+REJECT drop the phase cost at q=1: -1/2
+PASS same-latitude contrast
+PASS blind latitudes for every longitude
+PASS equator antipodal contrast

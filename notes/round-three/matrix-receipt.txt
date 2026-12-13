@@ -1,0 +1,10 @@
+PASS family 0 180 orthonormal-frame tensor and curvature tests
+PASS 16 32 normalized mesh flux 0
+PASS 32 64 normalized mesh flux 0
+PASS 64 128 normalized mesh flux 0
+PASS family 1 180 orthonormal-frame tensor and curvature tests
+PASS 16 32 normalized mesh flux -2
+PASS 32 64 normalized mesh flux -2
+PASS 64 128 normalized mesh flux -2
+PASS 200 same-circle blind tests and 2 cross-circle controls
+PASS opposite pole readings 1 and 0
