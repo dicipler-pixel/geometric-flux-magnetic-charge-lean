@@ -1,0 +1,4 @@
+Global trace -194 + 112*sqrt(3) - 194*sqrt(3)*I + 336*I phase -2pi/3
+Conic north and south -194 + 112*sqrt(3) - 336*I + 194*sqrt(3)*I -194 + 112*sqrt(3) - 194*sqrt(3)*I + 336*I
+PASS 360 words of lengths 2 through 10 and reversed orders
+PASS common reversal preserves the sign product, single reversal flips it
