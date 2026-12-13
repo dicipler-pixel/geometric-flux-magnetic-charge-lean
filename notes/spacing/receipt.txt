@@ -1,0 +1,7 @@
+spacing in degrees, absolute imaginary trace 90.0000000000 0.0178566683622
+spacing in degrees, absolute imaginary trace 120.000000000 0.0142896287467
+spacing in degrees, absolute imaginary trace 63.4789287741 0.0457656532027
+spacing in degrees, absolute imaginary trace 161.178258720 0.00754505840071
+PASS. A 60-degree step already exceeds 0.044.
+PASS Vandermonde Jacobian 1
+PASS direct kernel on 518400 ordered spacings 0.0457656328 60 degrees 0.045218285604
