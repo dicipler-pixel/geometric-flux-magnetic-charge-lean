@@ -1,0 +1,23 @@
+Exact Pauli tensor, pair overlap and oriented triple passed
+Fold False
+hemisphere 0 1 0.5 estimated quadrature error 5.5614538389470985e-15
+hemisphere -1 0 0.5 estimated quadrature error 5.5614538389470985e-15
+Fold True
+hemisphere 0 1 0.5 estimated quadrature error 5.5614538389470985e-15
+hemisphere -1 0 -0.5 estimated quadrature error 5.5614538389470985e-15
+396 points, max metric discrepancy, curvature error [np.float64(1.7763568394002505e-15), np.float64(1.891379741714161e-08)]
+fold 0 pole overlap 0.0 imaginary triple 0.25
+fold 1 pole overlap 1.0 imaginary triple -0.25
+triangle mesh 6 12 fold 0 flux 0.9999999999999989 min triangle modulus 0.7934030022599504
+triangle mesh 6 12 fold 1 flux 2.208718528794109e-17 min triangle modulus 0.7934030022599504
+triangle mesh 12 24 fold 0 flux 0.9999999999999973 min triangle modulus 0.9427345887539182
+triangle mesh 12 24 fold 1 flux -5.646036739229941e-16 min triangle modulus 0.9427345887539182
+triangle mesh 24 48 fold 0 flux 1.0000000000000027 min triangle modulus 0.9853329155062087
+triangle mesh 24 48 fold 1 flux -1.4228978897215798e-16 min triangle modulus 0.9853329155062087
+triangle mesh 48 96 fold 0 flux 1.0000000000000147 min triangle modulus 0.9963215632863465
+triangle mesh 48 96 fold 1 flux 1.3934598130799958e-15 min triangle modulus 0.9963215632863466
+analytic epsilon 0.1 sampled metric difference 0.02272685948388442
+analytic epsilon 0.01 sampled metric difference 0.0024751985098968587
+analytic epsilon 0.001 sampled metric difference 0.00024974525942078607
+analytic epsilon 0.0001 sampled metric difference 2.499699999458649e-05
+Exact analytic metric differences 9*e*z**4/(4*(e + z**6)*(z**2 - z + 1)*(z**2 + z + 1)) e*(z**2 - z + 1)*(z**2 + z + 1)/(4*(e + 1))

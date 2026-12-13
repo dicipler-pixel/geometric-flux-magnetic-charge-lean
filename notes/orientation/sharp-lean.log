@@ -1,0 +1,30 @@
+Sharp.lean:186:60: warning: Variable name `ht1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+@R_upper_slack : ∀ {e t : ℝ}, 0 < e → 0 ≤ t → t ≤ 1 → 0 ≤ 3 * e / L e - (R e t - R 0 t)
+@R_lower_slack : ∀ {e t : ℝ}, 0 < e → 0 ≤ t → t ≤ 1 → 0 ≤ 3 * e / L e + (R e t - R 0 t)
+@S_upper_slack : ∀ {e t : ℝ}, 0 < e → 0 ≤ t → t ≤ 1 → 0 ≤ 3 * e / L e - (S e t - S 0 t)
+@S_lower_slack : ∀ {e t : ℝ}, 0 < e → 0 ≤ t → t ≤ 1 → 0 ≤ 3 * e / L e + (S e t - S 0 t)
+@R_diff_abs_le : ∀ {e t : ℝ}, 0 < e → 0 ≤ t → t ≤ 1 → |R e t - R 0 t| ≤ 3 * e / L e
+@S_diff_abs_le : ∀ {e t : ℝ}, 0 < e → 0 ≤ t → t ≤ 1 → |S e t - S 0 t| ≤ 3 * e / L e
+@gR_diff_abs_le : ∀ {e t : ℝ}, 0 < e → 0 ≤ t → t ≤ 1 → |gR e t - gR 0 t| ≤ 3 * e / (4 * L e)
+@gS_diff_abs_le : ∀ {e t : ℝ}, 0 < e → 0 ≤ t → t ≤ 1 → |gS e t - gS 0 t| ≤ 3 * e / (4 * L e)
+@R_diff_attained : ∀ {e : ℝ}, 0 < e → |R e 1 - R 0 1| = 3 * e / L e
+@S_diff_attained : ∀ {e : ℝ}, 0 < e → |S e 1 - S 0 1| = 3 * e / L e
+@gR_diff_attained : ∀ {e : ℝ}, 0 < e → |gR e 1 - gR 0 1| = 3 * e / (4 * L e)
+@gS_diff_attained : ∀ {e : ℝ}, 0 < e → |gS e 1 - gS 0 1| = 3 * e / (4 * L e)
+'MonopoleA3.R_upper_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonopoleA3.R_lower_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonopoleA3.S_upper_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonopoleA3.S_lower_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonopoleA3.R_diff_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonopoleA3.S_diff_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonopoleA3.gR_diff_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonopoleA3.gS_diff_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonopoleA3.R_diff_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonopoleA3.S_diff_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonopoleA3.gR_diff_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonopoleA3.gS_diff_attained' depends on axioms: [propext, Classical.choice, Quot.sound]

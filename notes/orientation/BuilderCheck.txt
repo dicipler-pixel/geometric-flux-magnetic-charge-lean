@@ -1,0 +1,6 @@
+Difference divided by e, denominator: (t**2 + t + 1)*(3*e**2 + 3*e*t + 3*e + t**2 + t + 1)
+Difference divided by e, denominator: (e + 1)**3
+Difference divided by e, denominator: (e + 1)**3*(t**2 + t + 1)*(3*e**2 + 3*e*t + 3*e + t**2 + t + 1)
+PASS. Global metric expressions and endpoint controls.
+PASS. Two sample jets and removable source pole in a finite example.
+PASS. Identities for the exact real supremum distance.

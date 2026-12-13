@@ -1,0 +1,5 @@
+R -1 minimum nonzero coefficient 3 terms 15
+R 1 minimum nonzero coefficient 3 terms 12
+S -1 minimum nonzero coefficient 3 terms 9
+S 1 minimum nonzero coefficient 2 terms 6
+PASS. Both half-bounds, radial monotonicity and enlarged interval refuted.
