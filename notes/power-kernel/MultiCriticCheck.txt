@@ -1,0 +1,16 @@
+1 [(1, 2, -1/4), (-1, 2, 1/4)]
+2 [(2, 3, -1/4), (0, 4, 0), (-2, 3, 1/4)]
+3 [(3, 4, -1/4), (1, 6, -1/12), (-1, 6, 1/12), (-3, 4, 1/4)]
+4 [(4, 5, -1/4), (2, 8, -1/8), (0, 9, 0), (-2, 8, 1/8), (-4, 5, 1/4)]
+5 [(5, 6, -1/4), (3, 10, -3/20), (1, 12, -1/20), (-1, 12, 1/20), (-3, 10, 3/20), (-5, 6, 1/4)]
+6 [(6, 7, -1/4), (4, 12, -1/6), (2, 15, -1/12), (0, 16, 0), (-2, 15, 1/12), (-4, 12, 1/6), (-6, 7, 1/4)]
+Distinct azimuths and radial interpolation checks passed
+N=4 right-angle triple cannot distinguish +4 from -4
+N, amplitude, N times minimum imaginary separation 1 0.35355339059327373 0.4999999999999999
+N, amplitude, N times minimum imaginary separation 2 0.29289321881345265 0.41421356237309526
+N, amplitude, N times minimum imaginary separation 3 0.2670284637076851 0.35911675639654156
+N, amplitude, N times minimum imaginary separation 8 0.2312191401947008 0.2803052030018716
+N, amplitude, N times minimum imaginary separation 16 0.2197247674481341 0.25563129957916364
+N, amplitude, N times minimum imaginary separation 100 0.20979850740830375 0.2348481259821662
+N, amplitude, N times minimum imaginary separation 1000 0.20807187691733223 0.23129116606084427
+N, amplitude, N times minimum imaginary separation 10000 0.207898810483364 0.23093565475986153
