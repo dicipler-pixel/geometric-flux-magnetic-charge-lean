@@ -1,0 +1,27 @@
+PASS equal angular metric
+PASS oriented flux W = -2
+PASS oriented flux V = 0
+PASS V minus W overlap probability = 224/225 sin(d)^4
+PASS quarter turn W = 1/225
+PASS quarter turn V = 1
+PASS north W component 2
+PASS south W component 0
+PASS south W component 1 times sqrt(D)
+PASS global V component 1 times sqrt(D)
+PASS negative control: weight 3 breaks the equality at the equator
+PASS normalization
+PASS contrast on every latitude
+PASS half turn has zero contrast
+PASS eighth turn numerator 113
+PASS eighth turn numerator 169
+PASS maximizing equation
+PASS positive root gives half
+PASS latitude inversion
+PASS at maximum V returns
+PASS at maximum W amplitude squared
+PASS 204 interior points, spectrum and lowest-band metric
+PASS mesh 24 48 [-2, 0, 2] [0, 0, 0]
+PASS mesh 48 96 [-2, 0, 2] [0, 0, 0]
+PASS mesh 96 192 [-2, 0, 2] [0, 0, 0]
+PASS maximal contrast, z = -0.017978192210, latitude = -1.030130034 degrees
+PASS opposite latitude and equator fail maximal contrast
