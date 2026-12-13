@@ -1,0 +1,9 @@
+-- SPDX-License-Identifier: MIT
+-- At the pole with e = 1, the absolute difference is 3/8.
+import FluxCharge.Sharp
+
+open MonopoleA3
+
+example : |gR 1 1 - gR 0 1| ≤ (3 : ℝ) / 16 := by
+  rw [gR_diff_attained (e := 1) (by norm_num)]
+  norm_num [L]

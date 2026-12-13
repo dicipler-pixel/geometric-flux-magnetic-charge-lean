@@ -13,3 +13,4 @@ import FluxCharge.SpectralWall
 import FluxCharge.TwoLevelWall
 import FluxCharge.JordanWall
 import FluxCharge.PeelWall
+import FluxCharge.Sharp
