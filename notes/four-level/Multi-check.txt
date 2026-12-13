@@ -1,0 +1,13 @@
+Three levels, symbolic shared azimuthal metric: 16*a*b*(a + b)*(4*a + 3*b)/((2*a + b)**2*(2*a + 3*b)**2)
+3 levels. Sampled metric max discrepancy on claimed bands 1.5923942164874916e-09
+All-band, lower-only max pair discrepancies 0.594775257614349 0.5675948892135989
+case 0 all oriented fluxes [-2.00000000e+00  4.87184781e-18  2.00000000e+00]
+case 1 all oriented fluxes [-3.50103954e-17 -8.95643473e-18 -9.44933202e-19]
+4 levels. Sampled metric max discrepancy on claimed bands 1.6653345369377348e-16
+All-band, lower-only max pair discrepancies 2.2473876566261383e-16 2.220513810852149e-16
+case 0 all oriented fluxes [ 2.00000000e+00  1.39827841e-16  9.59291291e-17 -2.00000000e+00]
+case 1 all oriented fluxes [-2.80436493e-17  2.00000000e+00 -2.00000000e+00  1.37064902e-16]
+PASS
+Lowest-band oriented triple, case 0 (1.3877787807814457e-17-0.125j)
+Lowest-band oriented triple, case 1 (0.125+0j)
+Triple control passed
